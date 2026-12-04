@@ -31,10 +31,10 @@ Beginner to Intermediate to Advanced.
 
 ## Where it stands
 
-- **Stage:**
-  - **Milestone 1 (Beginner Meadows):** Built by Gemma on 2026-12-04 — **Pooty playtest PASSED** (phone-width real-device check still open).
-  - **Milestone 2 (Intermediate Town):** Built by Gemma on 2026-12-04, tested in headless Chrome, pushed to GitHub and served on GitHub Pages — **awaiting Pooty test** before handing to the player.
-  - **Milestone 3 (Advanced Peaks):** Starting immediately now (per Vincent's FULL BUILD order, no approval stop between milestones).
+- **Stage:** Full game (all three tiers — 25 levels, 75 stars, 3 badges) built by Gemma on 2026-12-04, tested locally in headless Chrome, pushed to GitHub, and live on GitHub Pages:
+  - **Milestone 1 (Beginner Meadows):** **Pooty playtest PASSED** (real-phone width check still open).
+  - **Milestone 2 (Intermediate Town):** Complete, tested & pushed — **awaiting Pooty test**.
+  - **Milestone 3 (Advanced Peaks):** Complete, tested & pushed — **awaiting Pooty test**.
 - **Working right now:**
   - Static HTML/CSS/JS game (`index.html`, `styles.css`, `js/*.js`)
     with zero frameworks, zero external assets/CDNs, zero API keys,
@@ -42,23 +42,14 @@ Beginner to Intermediate to Advanced.
   - Shared lightweight mission engine (`js/engine.js`) with CSS/SVG/emoji art,
     big tap targets, optional WebAudio SFX (off by default) + browser Read Aloud,
     tested at phone portrait (`390x844`) and desktop (`1280x800`) with zero overflow.
-  - Title screen, three-land trail map (**Beginner Meadows** and
-    **Intermediate Town** playable; **Advanced Peaks** shown locked /
-    coming soon), progress bar, stars/points/badges shelf, and
+  - Title screen, three-land trail map (**Beginner Meadows**,
+    **Intermediate Town**, and **Advanced Peaks** all playable in sequence),
+    progress bar, stars/points/badges shelf (`75` total stars, `3` badges), and
     `localStorage` save so returning players land straight on the
     map with stars and badges intact.
-  - All 8 Beginner Meadows levels (`b1`–`b8`, **First Steps** badge) — plus
-    Milestone 1 minor wording fixes folded in.
-  - All 10 Intermediate Town levels (`i1`–`i10`, **Getting Handy** badge):
-    Gems, Deep Research, Gemini Notebook, Right Tool (Gmail/Docs/Search/Gemini),
-    Google AI Studio Build & Remix, all 8 §5B Builder Bench stations
-    (ChatGPT, Claude, Grok, DeepSeek, GitHub Copilot, Bolt, Lovable, v0),
-    Flow + Pillowfort sketch-first media, Home Base & GitHub Shelf first lessons,
-    and Boss Level: First Relay Handover.
-- **Being built now (ordered 2026-12-04):**
-  - Milestone 3: Advanced Peaks (agents, Antigravity, priority lanes,
-    full Home Base pick-up/test/hand-back, full rotation swap loop,
-    verify-before-trusting, and Final Project — **AI Hand** badge).
+  - **Beginner Meadows (`b1`–`b8`, badge: First Steps):** All 8 levels + Milestone 1 minor wording fixes folded in.
+  - **Intermediate Town (`i1`–`i10`, badge: Getting Handy):** Gems, Deep Research, Gemini Notebook, Right Tool (Gmail/Docs/Search/Gemini), Google AI Studio Build & Remix, all 8 §5B Builder Bench stations (ChatGPT, Claude, Grok, DeepSeek, GitHub Copilot, Bolt, Lovable, v0), Flow + Pillowfort sketch-first media, Home Base & GitHub Shelf first lessons, and Boss Level: First Relay Handover.
+  - **Advanced Peaks (`a1`–`a7`, badge: AI Hand):** Agents / Gemini Tasks, Building with Antigravity, Priority Lanes (job-size routing), Home Base full Pick-Up → Local Test → Hand-Back loop, Full Rotation Swap Loop through the GitHub Shelf, Check Before You Trust It (deliverable inspection), and Final Project: Ship Something!
 - **Known problems:** Gemma's Antigravity allowance on AI Pro
   refills about every 5 hours with a weekly cap behind it — plan
   work in pieces that fit a session, and swap per the rules below
@@ -66,20 +57,9 @@ Beginner to Intermediate to Advanced.
 
 ## What's next
 
-1. **Gemma builds Milestone 2 now** (Intermediate tier + builder
-   bench stations & lightweight rules per
-   `UPDATE-bench-apps-2026-12-04.md` and
-   `UPDATE-lightweight-and-testing-2026-12-04.md`), pushes its
-   playable checkpoint live, status "awaiting Pooty test."
-2. **Gemma continues straight into Milestone 3** (Advanced tier:
-   full rotation, priority lanes, home-base local model station,
-   final project), pushes its playable checkpoint live, status
-   "awaiting Pooty test." No approval stop between milestones.
-3. Pooty playtests each tier as its checkpoint lands and records
-   the result in `HANDOFF.md`.
-4. Vincent playtests the Beginner tier on his own schedule —
-   it does not block the build. Once the full build exists,
-   tweaks and polish from his play come next.
+1. **Pooty playtests Milestone 2 (Intermediate Town)** and **Milestone 3 (Advanced Peaks)** at the live Pages URL (`https://vznts304.github.io/ai-teacher-game/`) and records pass/fail in `HANDOFF.md`.
+2. **Vincent playtests** on his own schedule (including confirming phone-width layout on his real Android phone).
+3. Tweaks and polish based on Pooty's and Vincent's playtests come next!
 
 ## Decisions already made
 

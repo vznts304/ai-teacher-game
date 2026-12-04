@@ -6,6 +6,32 @@ before starting.*
 
 ---
 
+## 2026-12-04 — Gemma (Antigravity) — Milestone 3 (Advanced Peaks) & FULL BUILD complete, tested & pushed (awaiting Pooty test)
+
+- **What I did:**
+  - Built all 7 **Advanced Peaks** levels (`js/levels-adv.js`) powered by the shared lightweight mission engine (`js/engine.js`) and wired into `index.html`, unlocking seamlessly after Intermediate Town Boss (`i10`) with full backwards compatibility for existing `localStorage` saves:
+    1. `a1` *Agents, Not Just Chat* — distinguish 1-reply chat vs. multi-step agent jobs (Gemini Tasks) & review/approve a proposed multi-step agent plan safely
+    2. `a2` *Building with an Agent (Antigravity)* — assemble a crisp desktop-agent brief (Goal + Lightweight Rules + Done Check, keeping AI Credit Overages on Never) and catch a bad step trying to pull in a heavy library/paid API key
+    3. `a3` *Priority Lanes* — visual energy-bar lane board; sort 6 real jobs of different sizes into Strong Cloud Lane, Small Free Lane, or Home Base (Local) with plain-word feedback explaining why each fits or would run dry
+    4. `a4` *Home Base: Pick-Up, Test & Hand-Back* — full 3-step local-model workflow: pull from GitHub Shelf during cloud cooldown → run local tests on Home PC, catch & patch a broken save check, re-run green → write handoff note & hand back through GitHub when cloud refills
+    5. `a5` *The Full Rotation (Swap Loop)* — order the full Swap Workflow (AI Studio → GitHub Shelf → Cloud Builders → Home Base), execute a cloud-to-cloud baton pass (Antigravity → Claude via GitHub), relay to Home Base when every cloud bar is empty, and close the loop with `PROJECT.md` + `HANDOFF.md`
+    6. `a6` *Check Before You Trust It* — inspect 3 finished agent deliverables against the original order to catch privacy/name leaks, an AI Credit Overages violation, and a false "tested" claim
+    7. `a7` *Final Project: Ship Something!* — 3-choice project track (`Neighborhood Tool Library`, `Family Recipe Box`, or `Weekend Trail Finder`) running every tier's skill in order (Idea & Safety → AI Studio Sketch & Priority Lane → Relay to Home Base → Local Test & Fix → Push & Ship Live) + **AI Hand** badge unlock
+  - Audited all `js/*.js` files to confirm zero personal names anywhere in game content, zero invented prices/quotas taught as facts, zero credentials/API keys, and zero external libraries/images/CDNs.
+  - Verified end-to-end in headless Google Chrome (via flatpak + CDP): returning save unlocking Intermediate & Advanced sequentially, ALL 10 Intermediate levels (`i1`–`i10`) + ALL 7 Advanced levels (`a1`–`a7`), wrong-answer hint recovery, **Getting Handy** and **AI Hand** badge unlocks, full reload persistence (`74 / 75` stars, `4150` points, `3` badges), perfect 75/75 star map celebration banner, mobile portrait (`390x844`) and desktop (`1280x800`) zero horizontal overflow, and zero console/runtime errors.
+- **State I left it in:** **FULL BUILD COMPLETE** (all 3 lands: 25 levels, 75 stars, 3 badges), pushed to `main` and served live on GitHub Pages. Milestones 2 and 3 are both **awaiting Pooty test** before handing to the player.
+- **Test URL:** https://vznts304.github.io/ai-teacher-game/
+- **What's left:**
+  1. **Pooty:** Playtest Milestone 2 (Intermediate Town) and Milestone 3 (Advanced Peaks) at the live Pages URL and record pass/fail here.
+  2. **Vincent:** Playtest on his own schedule (including confirming real phone-width display on Android).
+  3. **Next polish pass (after playtests):** Fold in any tweaks or feedback from Pooty & Vincent.
+- **Watch out for:**
+  - All 3 tiers unlock sequentially (`b1`→`b8`→`i1`→`i10`→`a1`→`a7`) and save progress in `localStorage` (`ai_teacher_game_save_v1`).
+  - Hard cost line held throughout: zero spend, zero external services/assets, AI Credit Overages stays on Never.
+- **Saved:** Committed and pushed to `https://github.com/vznts304/ai-teacher-game` (`main` branch).
+
+---
+
 ## 2026-12-04 — Gemma (Antigravity) — Milestone 2 (Intermediate Town) complete, tested & pushed (awaiting Pooty test)
 
 - **What I did:**
