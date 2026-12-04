@@ -15,13 +15,12 @@ Beginner to Intermediate to Advanced.
 
 ## Where it lives
 
-- **GitHub repo:** to be created for this project (name:
-  `ai-teacher-game`). The repo is the hub — all work moves through
-  it, per the workflow below.
-- **Test build (playable):** the repo served free through GitHub
-  Pages (fallback: Cloudflare Pages) so the newest build opens in
-  any browser, anywhere. **Test URL: [not live yet — record it here
-  the moment Pages is on.]**
+- **GitHub repo:** `https://github.com/vznts304/ai-teacher-game`
+  (name: `ai-teacher-game`, `main` branch). The repo is the hub —
+  all work moves through it, per the workflow below.
+- **Test build (playable):** served free through GitHub Pages
+  (`main` branch, root `/`) so the newest build opens in any
+  browser, anywhere. **Test URL: https://vznts304.github.io/ai-teacher-game/**
 - **Cloud seat:** Google AI Studio project — [to be linked when the
   project is pulled in there]
 - **Local copy:** Bazzite PC — `~/Projects/ai-teacher-game/`
@@ -32,11 +31,29 @@ Beginner to Intermediate to Advanced.
 
 ## Where it stands
 
-- **Stage:** first build ordered 2026-12-04; Gemma (Antigravity) is
-  the first builder.
-- **Working right now:** nothing yet — no playable build exists.
-- **Not built yet:** everything. Milestone 1 is the Beginner tier,
-  fully playable, with the level map showing all three tiers.
+- **Stage:** Milestone 1 (Beginner tier) built by Gemma on
+  2026-12-04, pushed to GitHub and published on GitHub Pages —
+  **awaiting Pooty test** before handing to the player.
+- **Working right now:**
+  - Static HTML/CSS/JS game (`index.html`, `styles.css`, `js/*.js`)
+    with zero frameworks, zero external assets/CDNs, zero API keys,
+    works fully offline once loaded.
+  - Responsive layout tested on mobile portrait (`390x844`) and
+    desktop (`1280x800`), big tap targets, optional WebAudio SFX
+    (off by default) + browser Read Aloud button on Spark's speech.
+  - Title screen, three-land trail map (**Beginner Meadows** open;
+    **Intermediate Town** and **Advanced Peaks** shown locked /
+    coming soon), progress bar, stars/points/badges shelf, and
+    `localStorage` save so returning players land straight on the
+    map with stars and badges intact.
+  - All 8 Beginner Meadows levels playable end-to-end (including
+    the 3-choice, 5-stage Boss Level and **First Steps** badge).
+- **Not built yet:**
+  - Milestone 2: Intermediate Town (6 core lessons + builder bench
+    stations & first relay handover per `UPDATE-bench-apps-2026-12-04.md`
+    and `UPDATE-lightweight-and-testing-2026-12-04.md`).
+  - Milestone 3: Advanced Peaks (5 levels + full rotation, priority
+    lanes, and home-base local model teaching station).
 - **Known problems:** Gemma's Antigravity allowance on AI Pro
   refills about every 5 hours with a weekly cap behind it — plan
   work in pieces that fit a session, and swap per the rules below
@@ -44,16 +61,21 @@ Beginner to Intermediate to Advanced.
 
 ## What's next
 
-1. Gemma builds Milestone 1: the Beginner tier, playable end to
-   end, level map with all three tiers (Intermediate and Advanced
-   shown locked), progress saved between sessions.
-2. The Milestone 1 build is pushed and live on the free Pages test
-   link; Pooty verifies it on disk and in a browser before calling
-   it done.
-3. The player playtests the Beginner tier on his phone and at home;
-   fixes and polish from that pass come before Milestone 2.
-4. Milestone 2: Intermediate tier + its own playable checkpoint.
-5. Milestone 3: Advanced tier + its own playable checkpoint.
+1. **Awaiting Pooty test (Milestone 1):** Pooty opens
+   `https://vznts304.github.io/ai-teacher-game/`, playtests
+   Beginner Meadows end to end (accuracy, mechanics, `localStorage`
+   persistence, external access), and records pass/fail in
+   `HANDOFF.md`.
+2. After Pooty passes Milestone 1, the player playtests the
+   Beginner tier on his phone and at home; any polish fixes land
+   before Milestone 2.
+3. Milestone 2: Intermediate tier + builder bench stations &
+   lightweight rules (per `UPDATE-bench-apps-2026-12-04.md` and
+   `UPDATE-lightweight-and-testing-2026-12-04.md`) + its own
+   playable checkpoint.
+4. Milestone 3: Advanced tier (full rotation, priority lanes,
+   home-base local model station, final project) + its own playable
+   checkpoint.
 
 ## Decisions already made
 
