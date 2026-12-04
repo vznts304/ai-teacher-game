@@ -77,7 +77,53 @@
     );
   }
 
+  // Compact shared visual card builder for Intermediate & Advanced intro diagrams
+  function flowIntroSvg(opts) {
+    var bg = opts.bg || '#eff6ff';
+    var accent = opts.accent || '#2563eb';
+    var leftBg = opts.leftBg || '#ffffff';
+    var rightBg = opts.rightBg || '#dcfce7';
+    var rightStroke = opts.rightStroke || '#22c55e';
+    return (
+      '<svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + (opts.aria || 'Mission illustration') + '">' +
+        '<rect x="10" y="10" width="340" height="150" rx="18" fill="' + bg + '"/>' +
+        '<rect x="24" y="34" width="124" height="92" rx="16" fill="' + leftBg + '" stroke="' + accent + '" stroke-width="3"/>' +
+        '<text x="86" y="74" text-anchor="middle" font-size="30">' + opts.leftIcon + '</text>' +
+        '<text x="86" y="99" text-anchor="middle" font-size="12" font-weight="900" fill="#17263c">' + opts.leftTitle + '</text>' +
+        '<text x="86" y="116" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4b5d75">' + opts.leftSub + '</text>' +
+        '<text x="180" y="88" text-anchor="middle" font-size="24" font-weight="900" fill="' + accent + '">' + (opts.midIcon || '➔') + '</text>' +
+        '<rect x="212" y="34" width="124" height="92" rx="16" fill="' + rightBg + '" stroke="' + rightStroke + '" stroke-width="3"/>' +
+        '<text x="274" y="74" text-anchor="middle" font-size="30">' + opts.rightIcon + '</text>' +
+        '<text x="274" y="99" text-anchor="middle" font-size="12" font-weight="900" fill="#17263c">' + opts.rightTitle + '</text>' +
+        '<text x="274" y="116" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">' + opts.rightSub + '</text>' +
+        '<text x="180" y="148" text-anchor="middle" font-size="12" font-weight="900" fill="#1e3a8a">' + opts.footer + '</text>' +
+      '</svg>'
+    );
+  }
+
   function levelIntroArt(levelId) {
+    var extraArt = {
+      i1: { bg: '#f5f3ff', accent: '#7c3aed', leftIcon: '📋', leftTitle: 'Saved Rules', leftSub: 'Set Once', midIcon: '💎', rightIcon: '🤖', rightTitle: 'Custom Gem', rightSub: 'Remembers Always', rightBg: '#ede9fe', rightStroke: '#7c3aed', footer: 'Build a Mini-Gemini Helper!', aria: 'Saved rules powering a custom Gem helper' },
+      i2: { bg: '#eff6ff', accent: '#2563eb', leftIcon: '❓', leftTitle: 'Big Question', leftSub: 'Worth a Report', midIcon: '📚', rightIcon: '🔎', rightTitle: 'Full Report', rightSub: 'Check the Sources', rightBg: '#dbeafe', rightStroke: '#2563eb', footer: 'Deep Research + Source Check!', aria: 'Deep Research report with citation checks' },
+      i3: { bg: '#ecfdf5', accent: '#059669', leftIcon: '📄', leftTitle: 'Your Pages', leftSub: 'Notes & Docs', midIcon: '📓', rightIcon: '🎧', rightTitle: 'Gemini Notebook', rightSub: 'Audio • Quiz • Cards', rightBg: '#dcfce7', rightStroke: '#16a34a', footer: 'Answers From YOUR Own Sources!', aria: 'Personal pages feeding Gemini Notebook' },
+      i4: { bg: '#fff7ed', accent: '#ea580c', leftIcon: '📬', leftTitle: 'Daily Jobs', leftSub: 'Mail • Docs • Web', midIcon: '🧭', rightIcon: '🚪', rightTitle: 'Right Door', rightSub: 'Gmail • Docs • Search', rightBg: '#ffedd5', rightStroke: '#f97316', footer: 'Pick the Best Google AI Door!', aria: 'Routing everyday jobs to the right AI tool' },
+      i5: { bg: '#f0f9ff', accent: '#0284c7', leftIcon: '💡', leftTitle: 'App Idea', leftSub: 'Plain Words', midIcon: '🏗️', rightIcon: '📱', rightTitle: 'AI Studio App', rightSub: 'Appears & Remixes', rightBg: '#e0f2fe', rightStroke: '#0284c7', footer: 'Describe It — Watch Version 1 Appear!', aria: 'App idea turning into a preview in Google AI Studio' },
+      i6: { bg: '#eef2ff', accent: '#4f46e5', leftIcon: '💬🧠', leftTitle: 'ChatGPT & Claude', leftSub: 'Build & Careful Work', midIcon: '🤝', rightIcon: '⚡🔦', rightTitle: 'Grok & DeepSeek', rightSub: 'Quick Fix & Logic', rightBg: '#e0e7ff', rightStroke: '#4f46e5', footer: 'Meet Your Chat & Reasoning Bench!', aria: 'Four chat and reasoning builder stations' },
+      i7: { bg: '#fdf4ff', accent: '#a21caf', leftIcon: '🦅⚡', leftTitle: 'Copilot & Bolt', leftSub: 'Finish Lines & Fast Apps', midIcon: '🛠️', rightIcon: '🦊🎨', rightTitle: 'Lovable & v0', rightSub: 'Web Apps & Crisp UI', rightBg: '#fae8ff', rightStroke: '#c026d3', footer: 'Meet Your Rapid App & UI Bench!', aria: 'Four rapid app and interface builder stations' },
+      i8: { bg: '#fef2f2', accent: '#dc2626', leftIcon: '🖍️', leftTitle: 'Sketch First', leftSub: 'Pillowfort Idea', midIcon: '🎬', rightIcon: '🎞️', rightTitle: 'Flow Scene', rightSub: 'Order & Fix Shots', rightBg: '#fee2e2', rightStroke: '#ef4444', footer: 'Sketch It, Direct It, Fix Any Off Shot!', aria: 'Sketching an idea and directing shots in Flow' },
+      i9: { bg: '#f0fdfa', accent: '#0d9488', leftIcon: '📦', leftTitle: 'GitHub Shelf', leftSub: 'Town Hub', midIcon: '🔄', rightIcon: '🏠', rightTitle: 'Home Base PC', rightSub: '∞ Never Runs Out', rightBg: '#ccfbf1', rightStroke: '#0d9488', footer: 'Shared Shelf + Your Own Local PC!', aria: 'GitHub shelf connecting to Home Base local PC' },
+      i10: { bg: '#fef3c7', accent: '#d97706', leftIcon: '🪫', leftTitle: 'Bar Runs Low', leftSub: 'Save + Note', midIcon: '📦', rightIcon: '🏠', rightTitle: 'Next Builder!', rightSub: 'Picks Up Cold', rightBg: '#fde68a', rightStroke: '#d97706', footer: 'Intermediate Boss: First Relay Handover!', aria: 'Relay baton pass through GitHub shelf' },
+      a1: { bg: '#eff6ff', accent: '#1d4ed8', leftIcon: '💬', leftTitle: 'Chat Question', leftSub: 'One Reply', midIcon: '➔', rightIcon: '🤖', rightTitle: 'Agent Job', rightSub: 'Multi-Step Plan', rightBg: '#dbeafe', rightStroke: '#2563eb', footer: 'Agents Take a Whole Job & Run Steps!', aria: 'Chat question versus multi-step AI agent job' },
+      a2: { bg: '#eef2ff', accent: '#4338ca', leftIcon: '📋', leftTitle: 'Clear Brief', leftSub: 'Goal + Rules', midIcon: '⚡', rightIcon: '🏗️', rightTitle: 'Antigravity', rightSub: 'Plan • Build • Check', rightBg: '#e0e7ff', rightStroke: '#4f46e5', footer: 'Brief the Desktop Agent & Catch Mistakes!', aria: 'Antigravity desktop agent planning and building' },
+      a3: { bg: '#fffbeb', accent: '#b45309', leftIcon: '📦⚡', leftTitle: 'Big vs. Small', leftSub: 'Jobs on Desk', midIcon: '🚦', rightIcon: '🛣️', rightTitle: 'Priority Lanes', rightSub: 'Right Lane, Right Size', rightBg: '#fef3c7', rightStroke: '#f59e0b', footer: 'Keep Big Jobs in Strong Lanes!', aria: 'Sorting big and small jobs into priority lanes' },
+      a4: { bg: '#f0fdfa', accent: '#0f766e', leftIcon: '📥', leftTitle: 'Pick Up & Test', leftSub: 'Run at Home', midIcon: '🔧', rightIcon: '📤', rightTitle: 'Fix & Hand Back', rightSub: 'Via GitHub Shelf', rightBg: '#ccfbf1', rightStroke: '#0d9488', footer: 'Home Base: Pick Up, Test Local, Hand Back!', aria: 'Home base local pick-up, test, and hand-back loop' },
+      a5: { bg: '#faf5ff', accent: '#7c3aed', leftIcon: '🏗️🤖', leftTitle: 'Cloud Bench', leftSub: 'Energy Bars Rotate', midIcon: '📦', rightIcon: '🏠', rightTitle: 'Home Base', rightSub: 'Always-Ready Stop', rightBg: '#ede9fe', rightStroke: '#7c3aed', footer: 'Run the Full Swap Loop Through GitHub!', aria: 'Full rotation swap workflow through GitHub and Home Base' },
+      a6: { bg: '#fff7ed', accent: '#c2410c', leftIcon: '📢', leftTitle: 'Agent Says Done', leftSub: 'A Claim Only!', midIcon: '🔎', rightIcon: '✅', rightTitle: 'Inspect Output', rightSub: 'Verify vs. Order', rightBg: '#ffedd5', rightStroke: '#ea580c', footer: 'Check Real Output Before Trusting Done!', aria: 'Inspecting agent output against the original order' },
+      a7: { bg: '#fef3c7', accent: '#b45309', leftIcon: '💡🏗️', leftTitle: 'Idea to Build', leftSub: 'Every Tier Skill', midIcon: '🚀', rightIcon: '🌐', rightTitle: 'Ship Something!', rightSub: 'Tested & Live', rightBg: '#fde68a', rightStroke: '#d97706', footer: 'Final Project: Earn Your AI Hand Badge!', aria: 'Final project shipping from idea to live app' }
+    };
+    if (extraArt[levelId]) {
+      return flowIntroSvg(extraArt[levelId]);
+    }
     if (levelId === 'b1') {
       return (
         '<svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Books stacked beside an AI helper predicting words">' +

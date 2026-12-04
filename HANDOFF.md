@@ -6,6 +6,34 @@ before starting.*
 
 ---
 
+## 2026-12-04 — Gemma (Antigravity) — Milestone 2 (Intermediate Town) complete, tested & pushed (awaiting Pooty test)
+
+- **What I did:**
+  - Built the reusable lightweight shared mission engine (`js/engine.js`) with CSS/SVG/emoji visual widgets (keeper station banners, animated energy bars, GitHub Hub + Handoff Board, live app preview mockups, Flow storyboard strip, and Home Base Local Test Runner) so new levels are compact data configs with zero libraries, frameworks, external assets, or API keys.
+  - Added custom inline SVG intro illustrations for all Intermediate & Advanced levels in `js/art.js` and responsive styles in `styles.css`.
+  - Built all 10 **Intermediate Town** levels (`js/levels-inter.js`), unlocking cleanly after Beginner Meadows Boss (`b8`) while keeping existing Milestone 1 `localStorage` saves intact:
+    1. `i1` *Build Your Own Helper (Gems)* — assemble saved instructions & run the Gem
+    2. `i2` *Deep Research* — pick a report-worthy question & flag a shaky citation
+    3. `i3` *Your Own Notebook (Gemini Notebook)* — load personal sources, verify source-grounded answers, pick Audio Overview
+    4. `i4` *The Right Tool for the Job* — route everyday jobs to AI in Gmail, AI in Docs, Search AI Mode, or the Gemini app
+    5. `i5` *First Build in AI Studio* — describe an app from plain words, watch Version 1 appear, and remix it
+    6. `i6` *Bench Tour: Chat & Thinkers* — visit-and-use stations with name-free keepers for **ChatGPT**, **Claude**, **Grok**, and **DeepSeek** + routing check
+    7. `i7` *Bench Tour: App & UI Builders* — visit-and-use stations with name-free keepers for **GitHub Copilot**, **Bolt**, **Lovable**, and **v0** + routing check
+    8. `i8` *Making Media with Flow* — sketch-first planning (Pillowfort idea), 3-shot Flow storyboard ordering, and fixing an off shot
+    9. `i9` *Home Base & The GitHub Shelf* — first lessons on the GitHub hub shelf, Home Base (`∞ Always Ready` local PC), and running a local test
+    10. `i10` *Boss: First Relay Handover* — playable energy-bar relay from AI Studio → GitHub Shelf + Handoff Note → Home Base local test & fix → final GitHub push; unlocks **Getting Handy** badge
+  - Folded in Pooty's Milestone 1 minor wording notes: fixed Level 5's picture prompt grammar (`Draw a happy dog at a sunny beach (bright day)` in `js/levels-5-8.js`) and updated the map welcome banner in `js/app.js` so a perfect 3-star run celebrates instead of asking to replay for 3 stars. (Checked `levels-5-8.js` for notes (b) and (c): neither "simple text game" nor a mixed door/link item appeared in the repo files.)
+  - Verified end-to-end in headless Google Chrome (via flatpak + CDP): Level 5 wording fix, returning M1 save unlocking `i1`, ALL 10 Intermediate levels (`i1`–`i10`) including wrong-answer hint recovery, **Getting Handy** badge unlock, full reload persistence (`53 / 54` stars, `2950` points, `2` badges), mobile portrait (`390x844`) and desktop (`1280x800`) zero horizontal overflow, and zero console/runtime errors.
+- **State I left it in:** Milestone 2 (**Intermediate Town**) is complete, pushed to `main`, and live on GitHub Pages — status is **awaiting Pooty test**. Continuing immediately into **Milestone 3 (Advanced Peaks)** per Vincent's FULL BUILD order.
+- **Test URL:** https://vznts304.github.io/ai-teacher-game/
+- **What's left:**
+  1. **Pooty:** Playtest Milestone 2 (Intermediate Town) at the live Pages URL and record pass/fail here.
+  2. **Gemma (starting now):** Build Milestone 3 (**Advanced Peaks**) back-to-back without stopping.
+- **Watch out for:** Keep strict zero-personal-names and no-invented-prices/quotas rules across Milestone 3; AI Credit Overages stays on Never.
+- **Saved:** Committed and pushed to `https://github.com/vznts304/ai-teacher-game` (`main` branch).
+
+---
+
 ## 2026-12-04 — Pooty — Vincent's order: FULL BUILD — Gemma builds Milestones 2 and 3 back to back, now
 
 - **The order (Vincent, by voice, 2026-12-04 ~08:13 EST):** "Go

@@ -31,35 +31,34 @@ Beginner to Intermediate to Advanced.
 
 ## Where it stands
 
-- **Stage:** Milestone 1 (Beginner tier) built by Gemma on
-  2026-12-04, pushed to GitHub and published on GitHub Pages —
-  **Pooty playtest PASSED 2026-12-04 (phone-width check still open)** before handing to the player.
-  **FULL BUILD ORDERED 2026-12-04 (Vincent):** Gemma is building
-  Milestones 2 and 3 back to back, now — see the top HANDOFF.md
-  entry. Vincent playtests Beginner on his own schedule; tweaks
-  and polish come after the full build exists.
+- **Stage:**
+  - **Milestone 1 (Beginner Meadows):** Built by Gemma on 2026-12-04 — **Pooty playtest PASSED** (phone-width real-device check still open).
+  - **Milestone 2 (Intermediate Town):** Built by Gemma on 2026-12-04, tested in headless Chrome, pushed to GitHub and served on GitHub Pages — **awaiting Pooty test** before handing to the player.
+  - **Milestone 3 (Advanced Peaks):** Starting immediately now (per Vincent's FULL BUILD order, no approval stop between milestones).
 - **Working right now:**
   - Static HTML/CSS/JS game (`index.html`, `styles.css`, `js/*.js`)
     with zero frameworks, zero external assets/CDNs, zero API keys,
     works fully offline once loaded.
-  - Responsive layout tested on mobile portrait (`390x844`) and
-    desktop (`1280x800`), big tap targets, optional WebAudio SFX
-    (off by default) + browser Read Aloud button on Spark's speech.
-  - Title screen, three-land trail map (**Beginner Meadows** open;
-    **Intermediate Town** and **Advanced Peaks** shown locked /
+  - Shared lightweight mission engine (`js/engine.js`) with CSS/SVG/emoji art,
+    big tap targets, optional WebAudio SFX (off by default) + browser Read Aloud,
+    tested at phone portrait (`390x844`) and desktop (`1280x800`) with zero overflow.
+  - Title screen, three-land trail map (**Beginner Meadows** and
+    **Intermediate Town** playable; **Advanced Peaks** shown locked /
     coming soon), progress bar, stars/points/badges shelf, and
     `localStorage` save so returning players land straight on the
     map with stars and badges intact.
-  - All 8 Beginner Meadows levels playable end-to-end (including
-    the 3-choice, 5-stage Boss Level and **First Steps** badge).
+  - All 8 Beginner Meadows levels (`b1`–`b8`, **First Steps** badge) — plus
+    Milestone 1 minor wording fixes folded in.
+  - All 10 Intermediate Town levels (`i1`–`i10`, **Getting Handy** badge):
+    Gems, Deep Research, Gemini Notebook, Right Tool (Gmail/Docs/Search/Gemini),
+    Google AI Studio Build & Remix, all 8 §5B Builder Bench stations
+    (ChatGPT, Claude, Grok, DeepSeek, GitHub Copilot, Bolt, Lovable, v0),
+    Flow + Pillowfort sketch-first media, Home Base & GitHub Shelf first lessons,
+    and Boss Level: First Relay Handover.
 - **Being built now (ordered 2026-12-04):**
-  - Milestone 2: Intermediate Town (6 core lessons + builder bench
-    stations & first relay handover per `UPDATE-bench-apps-2026-12-04.md`
-    and `UPDATE-lightweight-and-testing-2026-12-04.md`).
-  - Milestone 3: Advanced Peaks (5 levels + full rotation, priority
-    lanes, and home-base local model teaching station) — starts
-    immediately after Milestone 2's checkpoint, no approval stop
-    in between.
+  - Milestone 3: Advanced Peaks (agents, Antigravity, priority lanes,
+    full Home Base pick-up/test/hand-back, full rotation swap loop,
+    verify-before-trusting, and Final Project — **AI Hand** badge).
 - **Known problems:** Gemma's Antigravity allowance on AI Pro
   refills about every 5 hours with a weekly cap behind it — plan
   work in pieces that fit a session, and swap per the rules below

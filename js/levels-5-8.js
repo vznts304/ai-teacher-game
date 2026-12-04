@@ -53,8 +53,18 @@
       }
 
       function buildCaption() {
-        return 'A ' + labelFor(subjects, chosen.subject).toLowerCase() +
-               ' in ' + labelFor(settings, chosen.setting).toLowerCase() +
+        var subjMap = {
+          dog: 'a happy dog',
+          cat: 'an orange cat',
+          robot: 'a friendly bot'
+        };
+        var setMap = {
+          beach: 'at a sunny beach',
+          park: 'in a green park',
+          space: 'in outer space'
+        };
+        return (subjMap[chosen.subject] || 'a scene') + ' ' +
+               (setMap[chosen.setting] || '') +
                ' (' + labelFor(styles, chosen.style).toLowerCase() + ')';
       }
 
