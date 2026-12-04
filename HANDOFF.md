@@ -6,6 +6,16 @@ before starting.*
 
 ---
 
+## 2026-12-04 — Pooty — Milestone 1 playtest: PASS (one check still open)
+
+- **What I tested:** The live Pages build (https://vznts304.github.io/ai-teacher-game/) in a browser, playing as a first-time player.
+- **Results:** Loading PASS (home screen + level map, three tiers shown). Playthrough PASS — all 8 Beginner levels completed end to end, 3 stars each, 24/24 stars, no stuck screens or dead buttons. Lesson accuracy PASS — no false statements about AI/Gemini found; the fake facts in Levels 6 and 8 are presented as fake and flagged correctly. Progress saving PASS — after completing Levels 1–2 and reloading, progress (stars, points, unlocks) was still there.
+- **Still open:** Phone-width layout NOT verified — the test browser could not be resized to ~400px. Desktop layout uses a centered narrow column with no overflow, but the phone view must be confirmed on a real phone before it counts as checked.
+- **Minor wording notes for the next builder (none blocking):** (a) Levels 5 and 8 picture prompt preview reads "Draw A happy dog in sunny beach" — capital A, missing article. (b) Level 8 step 2 practice reply contains a confusing self-referential line about "a simple text game." (c) Level 7 item 5 mixes a door visit with clicking a link — confusing wording. (d) The map banner still says "Replay any mission for 3 stars" even after every mission has 3 stars.
+- **Verdict:** Milestone 1 passes the Pooty test gate on all desktop checks and is cleared for the player, with the phone-width check carried as the one open item. Next: Milestone 2 (Intermediate Town) per the existing plan.
+
+---
+
 ## 2026-12-04 — Gemma (Antigravity) — Milestone 1 complete, pushed & Pages enabled (awaiting Pooty test)
 
 - **What I did:**

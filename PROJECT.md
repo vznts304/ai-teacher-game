@@ -33,7 +33,7 @@ Beginner to Intermediate to Advanced.
 
 - **Stage:** Milestone 1 (Beginner tier) built by Gemma on
   2026-12-04, pushed to GitHub and published on GitHub Pages —
-  **awaiting Pooty test** before handing to the player.
+  **Pooty playtest PASSED 2026-12-04 (phone-width check still open)** before handing to the player.
 - **Working right now:**
   - Static HTML/CSS/JS game (`index.html`, `styles.css`, `js/*.js`)
     with zero frameworks, zero external assets/CDNs, zero API keys,
