@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e3a5f" />
+  <title>AI Quest — Learn AI by Playing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Persistent Top Bar (hidden on Title screen) -->
+    <header id="top-bar" class="top-bar hidden" aria-label="Game status bar">
+      <div class="top-bar-left">
+        <button id="btn-map" class="btn-icon-pill" type="button" aria-label="Go to Level Map">
+          <span class="btn-emoji" aria-hidden="true">🗺️</span>
+          <span class="btn-label">Map</span>
+        </button>
+      </div>
+
+      <div class="top-bar-stats" aria-label="Your progress">
+        <div class="stat-pill stat-stars" title="Stars earned">
+          <span aria-hidden="true">⭐</span>
+          <span id="stat-stars-val">0 / 24</span>
+        </div>
+        <div class="stat-pill stat-points" title="Points earned">
+          <span aria-hidden="true">⚡</span>
+          <span id="stat-points-val">0</span>
+        </div>
+        <button id="btn-badges" class="stat-pill stat-badges" type="button" aria-label="View your badges">
+          <span aria-hidden="true">🏅</span>
+          <span id="stat-badges-val">0</span>
+        </button>
+      </div>
+
+      <div class="top-bar-right">
+        <button id="btn-sound" class="btn-icon-only" type="button" aria-pressed="false" aria-label="Turn sound effects on" title="Sound effects: Off">
+          <span id="sound-icon" aria-hidden="true">🔇</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Stage -->
+    <main id="stage" class="stage" tabindex="-1"></main>
+
+    <!-- Celebration / Badges Modal -->
+    <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div id="modal-card" class="modal-card"></div>
+    </div>
+
+    <!-- Confetti Layer -->
+    <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+  </div>
+
+  <!-- Game scripts (plain JS, no build step, works offline & on GitHub Pages) -->
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/levels-1-4.js"></script>
+  <script src="js/levels-5-8.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

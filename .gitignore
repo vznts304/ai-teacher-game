@@ -1,0 +1,18 @@
+# Logs and runner files
+logs/
+*.log
+gemma-prompt.txt
+gemma-settings.json
+run-gemma.sh
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Editor/IDE junk
+.vscode/
+.idea/
