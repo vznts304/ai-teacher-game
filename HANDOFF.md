@@ -6,6 +6,53 @@ before starting.*
 
 ---
 
+## 2026-12-04 — Pooty — Vincent's order: FULL BUILD — Gemma builds Milestones 2 and 3 back to back, now
+
+- **The order (Vincent, by voice, 2026-12-04 ~08:13 EST):** "Go
+  ahead and have Gemma start working on the next two levels…
+  set up the whole entire thing, with all of the plans that we
+  have laid out, and then we'll go in there and tweak it once we
+  get it built." Beginner cost only ~2% of Gemma's 5-hour bucket,
+  so the whole game gets built out now instead of piecemeal.
+- **What this authorizes:** Gemma builds **Milestone 2
+  (Intermediate Town)** completely, pushes its playable
+  checkpoint live, marks it "awaiting Pooty test" — and then,
+  **without stopping for approval**, continues straight into
+  **Milestone 3 (Advanced Peaks)** and builds it completely the
+  same way. All plans already in the package apply:
+  - GEMMA-BRIEF.md — the tier plans, §5B bench stations landing
+    in Intermediate, the full rotation + priority lanes in
+    Advanced.
+  - The lightweight rule (§3B / UPDATE-lightweight-and-testing):
+    CSS/SVG/emoji only, no heavy assets or libraries, shared
+    mission machinery.
+  - The local-model home-base station is taught IN the game
+    (how the PC picks up work in a cooldown, testing there,
+    handing back).
+  - The 4 minor wording notes in Pooty's Milestone 1 playtest
+    entry below — fold the small fixes in if they fall in your
+    path; they are not a separate job.
+- **What does NOT block this build:** Vincent playtests the
+  Beginner tier on his own schedule. Nobody waits on that.
+  Tweaks and polish come AFTER the full build exists, not
+  between milestones.
+- **Still standing:** the Pooty test gate — each tier sits at
+  "awaiting Pooty test" until Pooty playtests it and records the
+  result here. The phone-width check from Milestone 1 stays open
+  (Vincent covers it on his own phone); it does not block
+  building.
+- **Hard lines (unchanged):** no spending, no new accounts, AI
+  Credit Overages stays on Never, no personal names in game
+  content, no invented prices or quotas taught as facts. Commit
+  and push after every work segment; update this log after each
+  milestone. If the allowance runs dry mid-build, stop at a
+  clean point and hand off per SWAP-CHECKLIST.md (Hermie is the
+  cooldown builder) rather than dying mid-build.
+- **State I left it in:** Order recorded; PROJECT.md updated;
+  package synced to the PC; Gemma dispatched on this job.
+
+---
+
 ## 2026-12-04 — Pooty — Milestone 1 playtest: PASS (one check still open)
 
 - **What I tested:** The live Pages build (https://vznts304.github.io/ai-teacher-game/) in a browser, playing as a first-time player.

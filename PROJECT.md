@@ -34,6 +34,10 @@ Beginner to Intermediate to Advanced.
 - **Stage:** Milestone 1 (Beginner tier) built by Gemma on
   2026-12-04, pushed to GitHub and published on GitHub Pages —
   **Pooty playtest PASSED 2026-12-04 (phone-width check still open)** before handing to the player.
+  **FULL BUILD ORDERED 2026-12-04 (Vincent):** Gemma is building
+  Milestones 2 and 3 back to back, now — see the top HANDOFF.md
+  entry. Vincent playtests Beginner on his own schedule; tweaks
+  and polish come after the full build exists.
 - **Working right now:**
   - Static HTML/CSS/JS game (`index.html`, `styles.css`, `js/*.js`)
     with zero frameworks, zero external assets/CDNs, zero API keys,
@@ -48,12 +52,14 @@ Beginner to Intermediate to Advanced.
     map with stars and badges intact.
   - All 8 Beginner Meadows levels playable end-to-end (including
     the 3-choice, 5-stage Boss Level and **First Steps** badge).
-- **Not built yet:**
+- **Being built now (ordered 2026-12-04):**
   - Milestone 2: Intermediate Town (6 core lessons + builder bench
     stations & first relay handover per `UPDATE-bench-apps-2026-12-04.md`
     and `UPDATE-lightweight-and-testing-2026-12-04.md`).
   - Milestone 3: Advanced Peaks (5 levels + full rotation, priority
-    lanes, and home-base local model teaching station).
+    lanes, and home-base local model teaching station) — starts
+    immediately after Milestone 2's checkpoint, no approval stop
+    in between.
 - **Known problems:** Gemma's Antigravity allowance on AI Pro
   refills about every 5 hours with a weekly cap behind it — plan
   work in pieces that fit a session, and swap per the rules below
@@ -61,21 +67,20 @@ Beginner to Intermediate to Advanced.
 
 ## What's next
 
-1. **Awaiting Pooty test (Milestone 1):** Pooty opens
-   `https://vznts304.github.io/ai-teacher-game/`, playtests
-   Beginner Meadows end to end (accuracy, mechanics, `localStorage`
-   persistence, external access), and records pass/fail in
-   `HANDOFF.md`.
-2. After Pooty passes Milestone 1, the player playtests the
-   Beginner tier on his phone and at home; any polish fixes land
-   before Milestone 2.
-3. Milestone 2: Intermediate tier + builder bench stations &
-   lightweight rules (per `UPDATE-bench-apps-2026-12-04.md` and
-   `UPDATE-lightweight-and-testing-2026-12-04.md`) + its own
-   playable checkpoint.
-4. Milestone 3: Advanced tier (full rotation, priority lanes,
-   home-base local model station, final project) + its own playable
-   checkpoint.
+1. **Gemma builds Milestone 2 now** (Intermediate tier + builder
+   bench stations & lightweight rules per
+   `UPDATE-bench-apps-2026-12-04.md` and
+   `UPDATE-lightweight-and-testing-2026-12-04.md`), pushes its
+   playable checkpoint live, status "awaiting Pooty test."
+2. **Gemma continues straight into Milestone 3** (Advanced tier:
+   full rotation, priority lanes, home-base local model station,
+   final project), pushes its playable checkpoint live, status
+   "awaiting Pooty test." No approval stop between milestones.
+3. Pooty playtests each tier as its checkpoint lands and records
+   the result in `HANDOFF.md`.
+4. Vincent playtests the Beginner tier on his own schedule —
+   it does not block the build. Once the full build exists,
+   tweaks and polish from his play come next.
 
 ## Decisions already made
 
@@ -106,6 +111,13 @@ Beginner to Intermediate to Advanced.
   progress is saved between sessions.
 - 2026-12-04 — No personal names anywhere in the game content —
   no real people's names for characters, examples, or text.
+- 2026-12-04 — FULL BUILD NOW (Vincent, voice): because the
+  Beginner tier cost only ~2% of Gemma's 5-hour bucket, Gemma
+  builds the WHOLE game out now — Milestone 2, then Milestone 3
+  back to back with no approval stop between them, all plans in
+  this package (GEMMA-BRIEF.md + the two UPDATE notes) applying.
+  Vincent playtests Beginner on his own time; tweaks and polish
+  happen after the full build exists.
 
 ## Notes
 
